@@ -1,0 +1,6 @@
+{
+  "name": "The Last Frontier",
+  "description": "An open-world 3D Western action-adventure set in 1898 featuring horseback riding, Dead Eye gunplay, dynamic day-night weather, wildlife hunting, camp management, and branching story chapters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
